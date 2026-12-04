@@ -43,12 +43,12 @@ GEM
     net-http (0.9.1)
       uri (>= 0.11.1)
     prism (2.1.0)
-    public_suffix (7.0.5)
+    public_suffix (7.1.0)
     rexml (3.4.4)
     uri (1.1.1)
-    webmock (3.40.0)
+    webmock (4.0.0)
       addressable (>= 2.8.0)
-      crack (>= 0.3.2)
+      crack (>= 0.4.6)
       hashdiff (>= 0.4.0, < 2.0.0)
 
 PLATFORMS
